@@ -1,6 +1,6 @@
 # Rolldown-Vite Performance Wins
 
-> A collection of perf improvement stats when users switch from current Vite (powered by Rollup) to Rolldown-powered-Vite. 
+> A collection of perf improvement stats when users switch from current Vite (powered by Rollup) to Rolldown-powered-Vite.
 
 Interested in trying it yourself? Check out [the guide](https://vite.dev/guide/rolldown.html).
 Got cool results to share? **PR welcome!**
@@ -9,6 +9,7 @@ Got cool results to share? **PR welcome!**
 
 | Project | Source | Social | Before (Vite) | After (No Native) | After (With Native) | Improvement |
 |---------|--------|--------|--------------|-------------------|---------------------|-------------|
+| Galactic Advisors | (private repo) | [Twitter](https://x.com/RenoPhilibert/status/1962202439656120507) | 88.54s | 6.83s | 1.96s | 45.17x |
 | Outline | [PR](https://github.com/outline/outline/pull/9523) | [Twitter](https://x.com/youyuxi/status/1944604243786428448) | 47.27s | 5.40s | 2.12s | 22.3x |
 | StructDB | (private repo) | [Website](https://structdb.net) | 20.98s | 4.53s | 1.19s  | 17x |
 | Excalidraw | [GitHub](https://github.com/sapphi-red/excalidraw/tree/trim-down-build) | [Twitter](https://x.com/youyuxi/status/1914278629875540368) | 22.9s | - | 1.4s | 16x |
